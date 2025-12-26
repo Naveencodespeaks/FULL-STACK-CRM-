@@ -1,0 +1,81 @@
+# =====================================================
+# BACKEND — Python / FastAPI
+# =====================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+.poetry/
+
+# Environment variables (BACKEND)
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+*.log
+logs/
+*.out
+
+*.sqlite3
+*.db
+*.sql
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+build/
+dist/
+*.egg-info/
+
+# =====================================================
+# FRONTEND — Node / Next.js / React
+# =====================================================
+
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+frontend/.env
+frontend/.env.*
+frontend/.env.local
+frontend/.env.*.local
+!frontend/.env.example
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================================================
+# DEVOPS / DOCKER
+# =====================================================
+
+docker-data/
+*.pid
+
+# =====================================================
+# IDE / EDITOR FILES
+# =====================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================================
+# OS FILES
+# =====================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
